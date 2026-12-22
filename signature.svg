@@ -1,0 +1,5 @@
+<svg width="240" height="32" viewBox="0 0 240 32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="">
+  <style>.line{stroke:#d0d7de}.dot{fill:#0f766e}@media(prefers-color-scheme:dark){.line{stroke:#30363d}.dot{fill:#2dd4bf}}</style>
+  <path class="line" d="M0 16h90m60 0h90"/><rect class="dot" x="106" y="8" width="12" height="16" rx="3" fill-opacity="0.15"/><path class="dot" d="M110 14h4v4h-4z"/>
+  <rect class="dot" x="122" y="8" width="12" height="16" rx="3" fill-opacity="0.35"/><path class="dot" d="M126 12h4v4h-4zm0 8h4v4h-4z"/>
+</svg>
