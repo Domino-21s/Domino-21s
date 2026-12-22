@@ -1,0 +1,6 @@
+<svg width="236" height="64" viewBox="0 0 236 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Backend">
+  <style>.bg{fill:#f0f6fc;stroke:#c2d7ee}.fg{stroke:#3572b0}.title{fill:#1f2328}@media(prefers-color-scheme:dark){.bg{fill:#101c2b;stroke:#294463}.fg{stroke:#78b4f5}.title{fill:#e6edf3}}</style>
+  <rect class="bg" width="236" height="64" rx="12"/>
+  <g class="fg" fill="none" stroke-width="1.8" stroke-linecap="round"><rect x="24" y="14" width="30" height="13" rx="4"/><rect x="24" y="37" width="30" height="13" rx="4"/><path d="M32 20h1m-1 23h1m13-23h2m-2 23h2"/></g>
+  <text class="title" x="78" y="41" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600">Backend</text>
+</svg>
