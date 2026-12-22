@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Domino-21s/Domino-21s/main/profile-banner.svg">
-  <img src="https://raw.githubusercontent.com/Domino-21s/Domino-21s/main/profile-banner-light.svg" alt="Domino — Exploring AI agents and full-stack applications" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Domino-21s/Domino-21s/d246c384b52b03402748b18486f9150cd5303ff0/profile-banner.svg">
+  <img src="https://raw.githubusercontent.com/Domino-21s/Domino-21s/d246c384b52b03402748b18486f9150cd5303ff0/profile-banner-light.svg" alt="Domino — Exploring AI agents and full-stack applications" width="100%">
 </picture>
 
 <br>
