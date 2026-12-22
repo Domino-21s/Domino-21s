@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Domino-21s/Domino-21s/main/profile-banner.svg">
-  <img src="https://raw.githubusercontent.com/Domino-21s/Domino-21s/main/profile-banner-light.svg" alt="Domino — AI Full-Stack Developer" width="100%">
+  <img src="https://raw.githubusercontent.com/Domino-21s/Domino-21s/main/profile-banner-light.svg" alt="Domino — Undergraduate student learning AI full-stack development" width="100%">
 </picture>
 
 <br>
@@ -8,8 +8,8 @@
 <table>
   <tr>
     <td width="1100">
-      <b>Building AI applications that are useful, reliable, and easy to understand.</b><br>
-      <sub>From agent workflows and retrieval systems to full-stack interfaces. Always learning through building.</sub>
+      <b>Undergraduate student learning AI full-stack development by building.</b><br>
+      <sub>Exploring agent workflows, retrieval systems, and practical web applications—one project at a time.</sub>
     </td>
     <td align="right" width="220">
       <a href="https://github.com/Domino-21s?tab=repositories"><img src="./explore-work.svg" alt="Explore my work" width="172"></a>
@@ -21,7 +21,7 @@
 
 <img src="./section-divider.svg" alt="" width="100%">
 
-### What I work with
+### Learning &amp; building
 
 <table>
   <tr>
