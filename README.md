@@ -5,14 +5,10 @@
 
 <br>
 
-<table>
-  <tr>
-    <td>
-      <b>Exploring AI agents and full-stack applications.</b><br>
-      <sub>Agent workflows, RAG, and practical web applications.</sub>
-    </td>
-  </tr>
-</table>
+<p>
+  <b>Exploring AI agents and full-stack applications.</b><br>
+  <sub>Agent workflows, RAG, and practical web applications.</sub>
+</p>
 
 <br>
 
