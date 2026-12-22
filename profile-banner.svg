@@ -26,7 +26,7 @@
   </g>
   <text x="158" y="92" fill="#8B95B5" font-family="Consolas, monospace" font-size="17" letter-spacing="2">HELLO, WORLD! I AM</text>
   <text x="68" y="171" fill="#F0F3FF" font-family="Arial, sans-serif" font-weight="700" font-size="64">Domino<tspan fill="#62E6D4">.</tspan></text>
-  <text x="72" y="213" fill="#C5CBE5" font-family="Arial, sans-serif" font-size="23">AI Full-Stack Developer &amp; Open Source Explorer</text>
+  <text x="72" y="213" fill="#C5CBE5" font-family="Arial, sans-serif" font-size="23">AI Full-Stack Developer</text>
   <text x="72" y="249" fill="#8B95B5" font-family="Consolas, monospace" font-size="16">Agent applications  /  RAG  /  Java &amp; Web</text>
   <g transform="translate(947 77)" opacity="0.88">
     <path d="M-40 0H40M0-40V40M-28-28L28 28M-28 28L28-28" stroke="#9D94FA" stroke-width="1.5"/>
