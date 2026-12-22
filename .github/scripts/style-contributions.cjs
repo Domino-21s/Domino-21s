@@ -20,5 +20,13 @@ for (const theme of ["dark", "light"]) {
     '<path d="M0 186H260" class="stroke-weak" stroke-opacity="0.35"/>',
     "</g>",
   ].join("");
-  fs.writeFileSync(file, `${svg.slice(0, start)}${label}${svg.slice(summaryStart)}`);
+  const styled = `${svg.slice(0, start)}${label}${svg.slice(summaryStart)}`;
+  const withoutMetrics = styled.replace(
+    /<g transform="translate\(608, 802\), scale\(2\)">[\s\S]*?(?=<text style="font-size: 16px;")/,
+    "",
+  );
+  if (withoutMetrics === styled) {
+    throw new Error(`Unable to locate star and fork metrics in ${file}`);
+  }
+  fs.writeFileSync(file, withoutMetrics);
 }
