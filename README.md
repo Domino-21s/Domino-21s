@@ -2,36 +2,18 @@
   <img src="./profile-banner.svg" alt="Domino — AI Full-Stack Developer and Open Source Explorer" width="100%">
 </p>
 
-<table>
-  <tr>
-    <td valign="top" width="58%">
+<h3 align="center">👋 Hey, I'm Domino</h3>
 
-### 👋 Hey, I'm Domino
-
-专注于 **AI 应用与全栈开发**，喜欢把复杂问题拆解成清晰、可靠、可验证的技术方案。
-
-希望把每一次学习，都变成可用的代码和有价值的贡献。
-
-</td>
-    <td valign="top" width="42%">
-
-```yaml
-focus: Agent Applications
-backend: Python · FastAPI · Java
-frontend: Vue · JavaScript
-interests: RAG · AI Engineering
-values: Build · Learn · Share
-```
-
-</td>
-  </tr>
-</table>
+<p align="center">
+  I work on <b>AI applications and full-stack development</b>, and I like turning complex problems into solutions that are clear, reliable, and verifiable.<br>
+  I try to turn everything I learn into working code and contributions that others can use.
+</p>
 
 <p align="center">
   <a href="https://github.com/Domino-21s?tab=repositories">
     <img src="https://img.shields.io/badge/Explore_My_Work-6C63FF?style=for-the-badge&logo=github&logoColor=white" alt="Explore my work">
   </a>
-  <a href="https://github.com/apache/fesod/pull/1399">
+  <a href="https://github.com/apache/fesod/pull/1400">
     <img src="https://img.shields.io/badge/Open_Source_Contribution-149C91?style=for-the-badge&logo=apache&logoColor=white" alt="Open source contribution">
   </a>
 </p>
@@ -44,9 +26,9 @@ values: Build · Learn · Share
 
 <table>
   <tr>
-    <td align="center" width="33%"><b>🤖 AI Engineering</b><br><sub>Agent Workflows · RAG<br>LangGraph · Dify · Milvus</sub></td>
-    <td align="center" width="33%"><b>⚙️ Backend</b><br><sub>Python · FastAPI · Java<br>API Design · Async Tasks</sub></td>
-    <td align="center" width="33%"><b>🎨 Frontend</b><br><sub>Vue · JavaScript · HTML/CSS<br>Interfaces · Integration</sub></td>
+    <td align="center" width="600"><b>🤖 AI Engineering</b><br><sub>Agent Workflows · RAG<br>LangGraph · Dify · Milvus</sub></td>
+    <td align="center" width="600"><b>⚙️ Backend</b><br><sub>Python · FastAPI · Java<br>API Design · Async Tasks</sub></td>
+    <td align="center" width="600"><b>🎨 Frontend</b><br><sub>Vue · JavaScript · HTML/CSS<br>Interfaces · Integration</sub></td>
   </tr>
 </table>
 
@@ -54,24 +36,22 @@ values: Build · Learn · Share
 
 <table>
   <tr>
-    <td valign="top" width="50%">
-
-**🤖 AI Application Engineering**
-
-- 设计 Agent 工作流，让复杂任务分步执行、状态可管理
-- 构建 RAG 应用，关注检索质量、来源引用与结果验证
-- 封装模型服务，处理结构化输出、异常与运行观测
-
-</td>
-    <td valign="top" width="50%">
-
-**💻 Full-Stack Development**
-
-- 从需求梳理、页面实现到接口联调，交付端到端功能
-- 关注表单校验、错误反馈与边界情况
-- 持续实践部署验证、效果评测与问题排查
-
-</td>
+    <td valign="top" width="600">
+      <b>🤖 AI Application Engineering</b>
+      <ul>
+        <li>Design agent workflows that split complex tasks into steps with manageable state</li>
+        <li>Build RAG applications, focusing on retrieval quality, source attribution, and result verification</li>
+        <li>Wrap model services, handling structured output, errors, and runtime observability</li>
+      </ul>
+    </td>
+    <td valign="top" width="600">
+      <b>💻 Full-Stack Development</b>
+      <ul>
+        <li>Deliver end-to-end features, from requirement breakdown and UI implementation to API integration</li>
+        <li>Care about form validation, error feedback, and edge cases</li>
+        <li>Keep practicing deployment verification, evaluation, and troubleshooting</li>
+      </ul>
+    </td>
   </tr>
 </table>
 
@@ -79,13 +59,13 @@ values: Build · Learn · Share
 
 <table>
   <tr>
-    <td width="70%">
+    <td valign="top" width="700">
       <h3><a href="https://github.com/apache/fesod">Apache Fesod <sub>(Incubating)</sub></a></h3>
-      <p>高性能、低内存占用的 Java 电子表格处理库。</p>
-      <p>🔧 <a href="https://github.com/apache/fesod/pull/1399"><b>Add Currency string converter</b></a><br>
-      <sub>在真实代码库中练习问题定位、功能实现与 Pull Request 协作。</sub></p>
+      <p>A high-performance, low-memory Java library for spreadsheet processing.</p>
+      <p>🔧 <a href="https://github.com/apache/fesod/pull/1400"><b>Add Currency string converter (#1400)</b></a><br>
+      <sub>Practicing issue triage, implementation, and pull request collaboration in a real codebase.</sub></p>
     </td>
-    <td align="center" width="30%">
+    <td align="center" valign="center" width="300">
       <a href="https://github.com/apache/fesod">
         <img src="https://img.shields.io/github/stars/apache/fesod?style=for-the-badge&logo=apache&label=Apache%20Fesod&color=6558D3" alt="Apache Fesod stars">
       </a>
@@ -99,15 +79,10 @@ values: Build · Learn · Share
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Domino-21s&show_icons=true&hide_border=true&bg_color=00000000&title_color=8B7CF6&icon_color=2DD4BF&text_color=C9D1D9&rank_icon=github">
     <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Domino-21s&show_icons=true&hide_border=true&bg_color=00000000&title_color=6558D3&icon_color=149C91&text_color=57606A&rank_icon=github" alt="Domino's GitHub stats">
-  </picture>
-  <picture>
+  </picture><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Domino-21s&hide_border=true&background=00000000&ring=8B7CF6&fire=2DD4BF&currStreakLabel=8B7CF6&sideLabels=8B7CF6&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9">
     <img width="49%" src="https://streak-stats.demolab.com/?user=Domino-21s&hide_border=true&background=00000000&ring=6558D3&fire=149C91&currStreakLabel=6558D3&sideLabels=6558D3&dates=57606A&currStreakNum=24292F&sideNums=24292F" alt="Domino's GitHub contribution streak">
   </picture>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3500&pause=1200&color=8B7CF6&center=true&vCenter=true&width=700&lines=Building+useful+AI+applications;Improving+retrieval+quality+and+evaluation;Growing+through+open-source+contributions" alt="Building useful AI applications, improving retrieval quality, and growing through open source">
 </p>
 
 ---
