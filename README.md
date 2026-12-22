@@ -1,20 +1,17 @@
 <p align="center">
-  <img src="./profile-banner.svg" alt="Domino — AI Full-Stack Developer and Open Source Explorer" width="100%">
+  <img src="./profile-banner.svg" alt="Domino — AI Full-Stack Developer" width="100%">
 </p>
 
 <h3 align="center">👋 Hey, I'm Domino</h3>
 
 <p align="center">
   I work on <b>AI applications and full-stack development</b>, and I like turning complex problems into solutions that are clear, reliable, and verifiable.<br>
-  I try to turn everything I learn into working code and contributions that others can use.
+  I turn what I learn into working code and useful products.
 </p>
 
 <p align="center">
   <a href="https://github.com/Domino-21s?tab=repositories">
     <img src="https://img.shields.io/badge/Explore_My_Work-6C63FF?style=for-the-badge&logo=github&logoColor=white" alt="Explore my work">
-  </a>
-  <a href="https://github.com/apache/fesod/pull/1400">
-    <img src="https://img.shields.io/badge/Open_Source_Contribution-149C91?style=for-the-badge&logo=apache&logoColor=white" alt="Open source contribution">
   </a>
 </p>
 
@@ -51,24 +48,6 @@
         <li>Care about form validation, error feedback, and edge cases</li>
         <li>Keep practicing deployment verification, evaluation, and troubleshooting</li>
       </ul>
-    </td>
-  </tr>
-</table>
-
-## 🌱 Open Source
-
-<table>
-  <tr>
-    <td valign="top" width="700">
-      <h3><a href="https://github.com/apache/fesod">Apache Fesod <sub>(Incubating)</sub></a></h3>
-      <p>A high-performance, low-memory Java library for spreadsheet processing.</p>
-      <p>🔧 <a href="https://github.com/apache/fesod/pull/1400"><b>Add Currency string converter (#1400)</b></a><br>
-      <sub>Practicing issue triage, implementation, and pull request collaboration in a real codebase.</sub></p>
-    </td>
-    <td align="center" valign="center" width="300">
-      <a href="https://github.com/apache/fesod">
-        <img src="https://img.shields.io/github/stars/apache/fesod?style=for-the-badge&logo=apache&label=Apache%20Fesod&color=6558D3" alt="Apache Fesod stars">
-      </a>
     </td>
   </tr>
 </table>
