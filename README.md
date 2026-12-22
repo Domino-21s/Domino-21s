@@ -1,75 +1,67 @@
-<p align="center">
-  <img src="./profile-banner.svg" alt="Domino — AI Full-Stack Developer" width="100%">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Domino-21s/Domino-21s/main/profile-banner.svg">
+  <img src="https://raw.githubusercontent.com/Domino-21s/Domino-21s/main/profile-banner-light.svg" alt="Domino — AI Full-Stack Developer" width="100%">
+</picture>
 
-<h3 align="center">👋 Hey, I'm Domino</h3>
-
-<p align="center">
-  I work on <b>AI applications and full-stack development</b>, and I like turning complex problems into solutions that are clear, reliable, and verifiable.<br>
-  I turn what I learn into working code and useful products.
-</p>
-
-<p align="center">
-  <a href="https://github.com/Domino-21s?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_My_Work-6C63FF?style=for-the-badge&logo=github&logoColor=white" alt="Explore my work">
-  </a>
-</p>
-
-## ⚡ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,java,vue,js,html,css,git&perline=8" alt="Python, FastAPI, Java, Vue, JavaScript, HTML, CSS and Git">
-</p>
+<br>
 
 <table>
   <tr>
-    <td align="center" width="600"><b>🤖 AI Engineering</b><br><sub>Agent Workflows · RAG<br>LangGraph · Dify · Milvus</sub></td>
-    <td align="center" width="600"><b>⚙️ Backend</b><br><sub>Python · FastAPI · Java<br>API Design · Async Tasks</sub></td>
-    <td align="center" width="600"><b>🎨 Frontend</b><br><sub>Vue · JavaScript · HTML/CSS<br>Interfaces · Integration</sub></td>
-  </tr>
-</table>
-
-## 🚀 What I Build
-
-<table>
-  <tr>
-    <td valign="top" width="600">
-      <b>🤖 AI Application Engineering</b>
-      <ul>
-        <li>Design agent workflows that split complex tasks into steps with manageable state</li>
-        <li>Build RAG applications, focusing on retrieval quality, source attribution, and result verification</li>
-        <li>Wrap model services, handling structured output, errors, and runtime observability</li>
-      </ul>
+    <td width="1100">
+      <b>Building AI applications that are useful, reliable, and easy to understand.</b><br>
+      <sub>From agent workflows and retrieval systems to full-stack interfaces. Always learning through building.</sub>
     </td>
-    <td valign="top" width="600">
-      <b>💻 Full-Stack Development</b>
-      <ul>
-        <li>Deliver end-to-end features, from requirement breakdown and UI implementation to API integration</li>
-        <li>Care about form validation, error feedback, and edge cases</li>
-        <li>Keep practicing deployment verification, evaluation, and troubleshooting</li>
-      </ul>
+    <td align="right" width="220">
+      <a href="https://github.com/Domino-21s?tab=repositories"><img src="./explore-work.svg" alt="Explore my work" width="172"></a>
     </td>
   </tr>
 </table>
 
-## 📊 GitHub at a Glance
+<br>
+
+<img src="./section-divider.svg" alt="" width="100%">
+
+### What I work with
+
+<table>
+  <tr>
+    <td valign="top" width="450">
+      <img src="./ai-engineering.svg" alt="AI Engineering" width="180"><br><br>
+      <b>Agent workflows · RAG · Model services</b><br><br>
+      <sub>LangGraph · Dify · Milvus<br>Retrieval quality · Source attribution<br>Structured output · Error handling</sub>
+    </td>
+    <td valign="top" width="450">
+      <img src="./backend.svg" alt="Backend" width="118"><br><br>
+      <b>APIs that support the product</b><br><br>
+      <sub>Python · FastAPI · Java<br>API design · Async tasks<br>Integration · Troubleshooting</sub>
+    </td>
+    <td valign="top" width="450">
+      <img src="./frontend.svg" alt="Frontend" width="136"><br><br>
+      <b>Interfaces that make complexity clear</b><br><br>
+      <sub>Vue · JavaScript · HTML / CSS<br>UI implementation · API integration<br>Validation · Edge cases</sub>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<img src="./section-divider.svg" alt="" width="100%">
+
+### GitHub activity
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Domino-21s&show_icons=true&hide_border=true&bg_color=00000000&title_color=8B7CF6&icon_color=2DD4BF&text_color=C9D1D9&rank_icon=github">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Domino-21s&show_icons=true&hide_border=true&bg_color=00000000&title_color=6558D3&icon_color=149C91&text_color=57606A&rank_icon=github" alt="Domino's GitHub stats">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Domino-21s&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=E6EDF3&amp;icon_color=2DD4BF&amp;text_color=8B949E&amp;rank_icon=github">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Domino-21s&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=24292F&amp;icon_color=0F766E&amp;text_color=57606A&amp;rank_icon=github" alt="Domino's GitHub stats">
   </picture><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Domino-21s&hide_border=true&background=00000000&ring=8B7CF6&fire=2DD4BF&currStreakLabel=8B7CF6&sideLabels=8B7CF6&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9">
-    <img width="49%" src="https://streak-stats.demolab.com/?user=Domino-21s&hide_border=true&background=00000000&ring=6558D3&fire=149C91&currStreakLabel=6558D3&sideLabels=6558D3&dates=57606A&currStreakNum=24292F&sideNums=24292F" alt="Domino's GitHub contribution streak">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Domino-21s&amp;hide_border=true&amp;background=00000000&amp;ring=2DD4BF&amp;fire=7C8CF8&amp;currStreakLabel=E6EDF3&amp;sideLabels=E6EDF3&amp;dates=8B949E&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3">
+    <img width="49%" src="https://streak-stats.demolab.com/?user=Domino-21s&amp;hide_border=true&amp;background=00000000&amp;ring=0F766E&amp;fire=5965C6&amp;currStreakLabel=24292F&amp;sideLabels=24292F&amp;dates=57606A&amp;currStreakNum=24292F&amp;sideNums=24292F" alt="Domino's GitHub contribution streak">
   </picture>
 </p>
 
----
+<br>
 
-<div align="center">
-
-*"Everything you lose is a step you take."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:62E6D4,100:8B7CF6&height=80&section=footer" alt="" width="100%">
-
-</div>
+<p align="center">
+  <sub><i>Everything you lose is a step you take.</i></sub><br>
+  <img src="./signature.svg" alt="" width="120">
+</p>
