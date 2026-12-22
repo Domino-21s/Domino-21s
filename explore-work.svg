@@ -1,0 +1,6 @@
+<svg width="344" height="88" viewBox="0 0 344 88" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Explore my work">
+  <style>.bg{fill:#f0faf8;stroke:#b8ded8}.fg{stroke:#0f766e}.title{fill:#0f766e}@media(prefers-color-scheme:dark){.bg{fill:#0d211f;stroke:#1d4842}.fg{stroke:#2dd4bf}.title{fill:#5eead4}}</style>
+  <rect class="bg" x="1" y="1" width="342" height="86" rx="12"/>
+  <text class="title" x="30" y="55" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="600">Explore my work</text>
+  <g class="fg" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M267 44h34m-12-12 12 12-12 12"/></g>
+</svg>
