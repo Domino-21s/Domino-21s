@@ -47,17 +47,12 @@
 
 <img src="./section-divider.svg" alt="" width="100%">
 
-### GitHub activity
+### Contributions
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Domino-21s&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=E6EDF3&amp;icon_color=2DD4BF&amp;text_color=8B949E&amp;rank_icon=github">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Domino-21s&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=24292F&amp;icon_color=0F766E&amp;text_color=57606A&amp;rank_icon=github" alt="Domino's GitHub stats">
-  </picture><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Domino-21s&amp;hide_border=true&amp;background=00000000&amp;ring=2DD4BF&amp;fire=7C8CF8&amp;currStreakLabel=E6EDF3&amp;sideLabels=E6EDF3&amp;dates=8B949E&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3">
-    <img width="49%" src="https://streak-stats.demolab.com/?user=Domino-21s&amp;hide_border=true&amp;background=00000000&amp;ring=0F766E&amp;fire=5965C6&amp;currStreakLabel=24292F&amp;sideLabels=24292F&amp;dates=57606A&amp;currStreakNum=24292F&amp;sideNums=24292F" alt="Domino's GitHub contribution streak">
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Domino-21s/Domino-21s/main/profile-3d-contrib/contributions-dark.svg">
+  <img src="https://raw.githubusercontent.com/Domino-21s/Domino-21s/main/profile-3d-contrib/contributions-light.svg" alt="Domino's yearly contribution graph" width="100%">
+</picture>
 
 <br>
 
