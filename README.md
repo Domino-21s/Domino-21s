@@ -36,14 +36,6 @@ values: Build · Learn · Share
   </a>
 </p>
 
-## 👨‍💻 About Me
-
-- 🎓 计算机科学专业，持续打磨全栈开发与 AI 应用工程能力
-- 🤖 聚焦 **Agent 应用、RAG 知识检索与大模型服务集成**
-- 💻 使用 **Python / FastAPI、Java、Vue / JavaScript** 构建前后端功能
-- 🔍 重视结构化输出、异常处理、异步任务与结果可追溯
-- 🌱 通过真实项目、代码评审和 **开源协作** 不断成长
-
 ## ⚡ Tech Stack
 
 <p align="center">
@@ -60,17 +52,28 @@ values: Build · Learn · Share
 
 ## 🚀 What I Build
 
-### AI Application Engineering
+<table>
+  <tr>
+    <td valign="top" width="50%">
 
-- 设计 Agent 工作流与工具调用流程，让复杂任务分步执行、状态可管理
-- 构建知识检索与 RAG 应用，关注检索质量、来源引用和结果可验证性
-- 封装模型调用服务，处理结构化结果、超时、异常与运行观测
+**🤖 AI Application Engineering**
 
-### Full-Stack Development
+- 设计 Agent 工作流，让复杂任务分步执行、状态可管理
+- 构建 RAG 应用，关注检索质量、来源引用与结果验证
+- 封装模型服务，处理结构化输出、异常与运行观测
 
-- 从需求梳理、页面实现到接口联调，完成可使用的端到端功能
-- 关注表单校验、错误反馈与边界情况，提升功能的稳定性和易用性
-- 持续实践部署验证、效果评测与问题排查等工程方法
+</td>
+    <td valign="top" width="50%">
+
+**💻 Full-Stack Development**
+
+- 从需求梳理、页面实现到接口联调，交付端到端功能
+- 关注表单校验、错误反馈与边界情况
+- 持续实践部署验证、效果评测与问题排查
+
+</td>
+  </tr>
+</table>
 
 ## 🌱 Open Source
 
@@ -103,12 +106,9 @@ values: Build · Learn · Share
   </picture>
 </p>
 
-## 📌 What I'm Focused On
-
-- Building stronger **Python, Java, and web development** fundamentals
-- Turning coursework and ideas into **complete, well-documented projects**
-- Exploring **agent workflows, retrieval quality, and AI application evaluation**
-- Making small, consistent **open-source contributions**
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3500&pause=1200&color=8B7CF6&center=true&vCenter=true&width=700&lines=Building+useful+AI+applications;Improving+retrieval+quality+and+evaluation;Growing+through+open-source+contributions" alt="Building useful AI applications, improving retrieval quality, and growing through open source">
+</p>
 
 ---
 
