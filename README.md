@@ -1,13 +1,40 @@
-<div align="center">
+<p align="center">
+  <img src="./profile-banner.svg" alt="Domino — AI Full-Stack Developer and Open Source Explorer" width="100%">
+</p>
 
-# Hi, I'm Domino 👋
+<table>
+  <tr>
+    <td valign="top" width="58%">
 
-**AI Full-Stack Developer · Java & Web · Agent Applications · Open Source**
+### 👋 Hey, I'm Domino
 
-专注于 AI 应用与全栈开发，持续学习、动手构建，<br>
+专注于 **AI 应用与全栈开发**，喜欢把复杂问题拆解成清晰、可靠、可验证的技术方案。
+
 希望把每一次学习，都变成可用的代码和有价值的贡献。
 
-</div>
+</td>
+    <td valign="top" width="42%">
+
+```yaml
+focus: Agent Applications
+backend: Python · FastAPI · Java
+frontend: Vue · JavaScript
+interests: RAG · AI Engineering
+values: Build · Learn · Share
+```
+
+</td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/Domino-21s?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_My_Work-6C63FF?style=for-the-badge&logo=github&logoColor=white" alt="Explore my work">
+  </a>
+  <a href="https://github.com/apache/fesod/pull/1399">
+    <img src="https://img.shields.io/badge/Open_Source_Contribution-149C91?style=for-the-badge&logo=apache&logoColor=white" alt="Open source contribution">
+  </a>
+</p>
 
 ## 👨‍💻 About Me
 
@@ -17,22 +44,19 @@
 - 🔍 重视结构化输出、异常处理、异步任务与结果可追溯
 - 🌱 通过真实项目、代码评审和 **开源协作** 不断成长
 
-## 🛠️ Tech Stack
+## ⚡ Tech Stack
 
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph">
-  <img src="https://img.shields.io/badge/Dify-1C64F2?style=flat-square&logoColor=white" alt="Dify">
-  <img src="https://img.shields.io/badge/RAG-5B5FEF?style=flat-square&logoColor=white" alt="RAG">
-  <img src="https://img.shields.io/badge/Milvus-00A1EA?style=flat-square&logo=milvus&logoColor=white" alt="Milvus">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,java,vue,js,html,css,git&perline=8" alt="Python, FastAPI, Java, Vue, JavaScript, HTML, CSS and Git">
 </p>
+
+<table>
+  <tr>
+    <td align="center" width="33%"><b>🤖 AI Engineering</b><br><sub>Agent Workflows · RAG<br>LangGraph · Dify · Milvus</sub></td>
+    <td align="center" width="33%"><b>⚙️ Backend</b><br><sub>Python · FastAPI · Java<br>API Design · Async Tasks</sub></td>
+    <td align="center" width="33%"><b>🎨 Frontend</b><br><sub>Vue · JavaScript · HTML/CSS<br>Interfaces · Integration</sub></td>
+  </tr>
+</table>
 
 ## 🚀 What I Build
 
@@ -50,12 +74,34 @@
 
 ## 🌱 Open Source
 
-### [Apache Fesod (Incubating)](https://github.com/apache/fesod)
+<table>
+  <tr>
+    <td width="70%">
+      <h3><a href="https://github.com/apache/fesod">Apache Fesod <sub>(Incubating)</sub></a></h3>
+      <p>高性能、低内存占用的 Java 电子表格处理库。</p>
+      <p>🔧 <a href="https://github.com/apache/fesod/pull/1399"><b>Add Currency string converter</b></a><br>
+      <sub>在真实代码库中练习问题定位、功能实现与 Pull Request 协作。</sub></p>
+    </td>
+    <td align="center" width="30%">
+      <a href="https://github.com/apache/fesod">
+        <img src="https://img.shields.io/github/stars/apache/fesod?style=for-the-badge&logo=apache&label=Apache%20Fesod&color=6558D3" alt="Apache Fesod stars">
+      </a>
+    </td>
+  </tr>
+</table>
 
-A high-performance, memory-efficient Java library for reading and writing spreadsheets.
+## 📊 GitHub at a Glance
 
-- 🔧 **Current contribution:** [Add Currency string converter](https://github.com/apache/fesod/pull/1399)
-- 💡 **What I'm practicing:** understanding an established codebase, implementing focused changes, and collaborating through pull requests
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Domino-21s&show_icons=true&hide_border=true&bg_color=00000000&title_color=8B7CF6&icon_color=2DD4BF&text_color=C9D1D9&rank_icon=github">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Domino-21s&show_icons=true&hide_border=true&bg_color=00000000&title_color=6558D3&icon_color=149C91&text_color=57606A&rank_icon=github" alt="Domino's GitHub stats">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Domino-21s&hide_border=true&background=00000000&ring=8B7CF6&fire=2DD4BF&currStreakLabel=8B7CF6&sideLabels=8B7CF6&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9">
+    <img width="49%" src="https://streak-stats.demolab.com/?user=Domino-21s&hide_border=true&background=00000000&ring=6558D3&fire=149C91&currStreakLabel=6558D3&sideLabels=6558D3&dates=57606A&currStreakNum=24292F&sideNums=24292F" alt="Domino's GitHub contribution streak">
+  </picture>
+</p>
 
 ## 📌 What I'm Focused On
 
@@ -70,6 +116,6 @@ A high-performance, memory-efficient Java library for reading and writing spread
 
 *"Everything you lose is a step you take."*
 
-**Thanks for stopping by — feel free to explore my repositories and follow along.**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:62E6D4,100:8B7CF6&height=80&section=footer" alt="" width="100%">
 
 </div>
