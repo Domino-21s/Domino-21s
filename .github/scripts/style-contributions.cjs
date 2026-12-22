@@ -1,7 +1,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 
-const directory = path.join(__dirname, "../../profile-3d-contrib");
+const directory = path.resolve(process.cwd(), "profile-3d-contrib");
 for (const theme of ["dark", "light"]) {
   const file = path.join(directory, `contributions-${theme}.svg`);
   const svg = fs.readFileSync(file, "utf8");
