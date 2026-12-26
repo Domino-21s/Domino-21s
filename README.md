@@ -28,8 +28,8 @@
 ### Contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Domino-21s/Domino-21s/234d6307336c7e4734e4ab020285c89ea862d036/profile-3d-contrib/contributions-dark.svg">
-  <img src="https://raw.githubusercontent.com/Domino-21s/Domino-21s/234d6307336c7e4734e4ab020285c89ea862d036/profile-3d-contrib/contributions-light.svg" alt="Domino's yearly contribution graph" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Domino-21s/Domino-21s/977fa64814b199972a7fcab18b2f2584fbd6b372/profile-3d-contrib/contributions-dark.svg">
+  <img src="https://raw.githubusercontent.com/Domino-21s/Domino-21s/977fa64814b199972a7fcab18b2f2584fbd6b372/profile-3d-contrib/contributions-light.svg" alt="Domino's yearly contribution graph" width="100%">
 </picture>
 
 <br>
